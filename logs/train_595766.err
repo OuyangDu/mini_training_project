@@ -1,0 +1,9 @@
+Using default tag: latest
+latest: Pulling from library/ubuntu
+01d7766a2e4a: Pulling fs layer
+01d7766a2e4a: Verifying Checksum
+01d7766a2e4a: Download complete
+01d7766a2e4a: Pull complete
+Digest: sha256:d1e2e92c075e5ca139d51a140fff46f84315c0fdce203eab2807c7e495eff4f9
+Status: Downloaded newer image for ubuntu:latest
+docker.io/library/ubuntu:latest

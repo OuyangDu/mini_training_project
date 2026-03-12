@@ -1,0 +1,114 @@
+Job started on: compute1-exec-281.ris.wustl.edu
+Working directory: /storage1/fs1/ftom/Active/Ouyang/cluster_learning/mini_project
+Date: Wed Mar 11 23:35:14 UTC 2026
+Wed Mar 11 23:35:14 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 550.54.15              Driver Version: 550.54.15      CUDA Version: 12.4     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-SXM4-40GB          On  |   00000000:07:00.0 Off |                    0 |
+| N/A   34C    P0             56W /  400W |     222MiB /  40960MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   1  NVIDIA A100-SXM4-40GB          On  |   00000000:0F:00.0 Off |                    0 |
+| N/A   34C    P0             97W /  400W |   10377MiB /  40960MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   2  NVIDIA A100-SXM4-40GB          On  |   00000000:47:00.0 Off |                    0 |
+| N/A   34C    P0             58W /  400W |       0MiB /  40960MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   3  NVIDIA A100-SXM4-40GB          On  |   00000000:4E:00.0 Off |                    0 |
+| N/A   32C    P0             60W /  400W |       0MiB /  40960MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   4  NVIDIA A100-SXM4-40GB          On  |   00000000:87:00.0 Off |                    0 |
+| N/A   36C    P0             58W /  400W |       0MiB /  40960MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   5  NVIDIA A100-SXM4-40GB          On  |   00000000:90:00.0 Off |                    0 |
+| N/A   36C    P0             55W /  400W |       0MiB /  40960MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   6  NVIDIA A100-SXM4-40GB          On  |   00000000:B7:00.0 Off |                    0 |
+| N/A   36C    P0             54W /  400W |       0MiB /  40960MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   7  NVIDIA A100-SXM4-40GB          On  |   00000000:BD:00.0 Off |                    0 |
+| N/A   35C    P0             62W /  400W |       0MiB /  40960MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
++-----------------------------------------------------------------------------------------+
+torch: 2.10.0+cu128
+cuda available: True
+gpu: NVIDIA A100-SXM4-40GB
+============================================================
+Starting training script
+PyTorch version: 2.10.0+cu128
+CUDA available: True
+Using device: cuda
+GPU name: NVIDIA A100-SXM4-40GB
+============================================================
+Beginning training...
+
+Epoch [1/5] | Train Loss: 0.5673 | Train Acc: 0.8004 | Test Loss: 0.4741 | Test Acc: 0.8321
+Epoch [2/5] | Train Loss: 0.3968 | Train Acc: 0.8597 | Test Loss: 0.4131 | Test Acc: 0.8518
+Epoch [3/5] | Train Loss: 0.3542 | Train Acc: 0.8708 | Test Loss: 0.3976 | Test Acc: 0.8579
+Epoch [4/5] | Train Loss: 0.3280 | Train Acc: 0.8804 | Test Loss: 0.3713 | Test Acc: 0.8702
+Epoch [5/5] | Train Loss: 0.3084 | Train Acc: 0.8867 | Test Loss: 0.3509 | Test Acc: 0.8755
+
+Training complete.
+Model saved to: outputs/fashion_mnist_mlp.pt
+Job finished on: Wed Mar 11 23:36:18 UTC 2026
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@compute1-exec-281.ris.wustl.edu>
+Subject: Job 595766: <./run_train_gpu.sh> in cluster <compute1-lsf> Done
+
+Job <./run_train_gpu.sh> was submitted from host <compute1-exec-199.ris.wustl.edu> by user <odu> in cluster <compute1-lsf> at Wed Mar 11 18:34:29 2026
+Job was executed on host(s) <compute1-exec-281.ris.wustl.edu>, in queue <general>, as user <odu> in cluster <compute1-lsf> at Wed Mar 11 18:34:31 2026
+</home/d.ouyang> was used as the home directory.
+</storage1/fs1/ftom/Active/Ouyang/cluster_learning/mini_project> was used as the working directory.
+Started at Wed Mar 11 18:34:31 2026
+Terminated at Wed Mar 11 18:36:31 2026
+Results reported at Wed Mar 11 18:36:31 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+./run_train_gpu.sh
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   78.38 sec.
+    Max Memory :                                 989 MB
+    Average Memory :                             510.93 MB
+    Total Requested Memory :                     4096.00 MB
+    Delta Memory :                               3107.00 MB
+    Max Swap :                                   974 MB
+    Max Processes :                              8
+    Max Threads :                                16
+    Run time :                                   126 sec.
+    Turnaround time :                            122 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file <logs/train_595766.err> for stderr output of this job.
+
